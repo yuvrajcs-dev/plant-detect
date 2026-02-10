@@ -1,0 +1,7 @@
+{
+  "name": "FloraScan AI - Plant Disease Diagnostic System",
+  "description": "An advanced plant health diagnostic tool utilizing Gemini AI to detect diseases, suggest treatments, and track plant health trends.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
